@@ -110,7 +110,6 @@ export default function Footer() {
               ['Contact', '/contact'],
               ['Pricing', '/pricing'],
               ['Get a 3D Quote', '/get-a-quote'],
-              ['Kyzer Studio', '/studio'],
             ].map(([label, href]) => (
               <a key={href} href={href} style={{ fontSize: 13, color: '#888', textDecoration: 'none', transition: 'color 0.2s' }}
                 onMouseEnter={e => (e.currentTarget.style.color = '#FF8C35')}
